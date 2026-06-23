@@ -1,0 +1,136 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(
+        135deg,
+        #ffd6e7,
+        #ffc2d1,
+        #ffe5ec
+    );
+    overflow-x: hidden;
+    overflow-y: auto;
+    font-family:'Poppins',sans-serif;
+    background: linear-gradient(
+-45deg,
+#ffd6e7,
+#ffc2d1,
+#ffe5ec,
+#ffb3c6
+);
+
+background-size: 400% 400%;
+
+animation: gradientMove 12s ease infinite;
+}
+@keyframes gradientMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+.container{
+    width:85%;
+    max-width:850px;
+    text-align:center;
+    padding:40px;
+    background:rgba(255,255,255,0.25);
+    backdrop-filter:blur(10px);
+    border-radius:25px;
+    box-shadow:0 8px 30px rgba(255,105,180,0.2);
+    animation:fadeIn 2s ease;
+    z-index:2;
+    border:1px solid rgba(255,255,255,0.4);
+
+animation: glow 3s ease-in-out infinite;
+@keyframes glow{
+
+0%,100%{
+box-shadow:
+0 0 20px rgba(255,105,180,.2);
+}
+
+50%{
+box-shadow:
+0 0 40px rgba(255,105,180,.6);
+}
+
+}
+}
+
+h1{
+    font-family:'Great Vibes',cursive;
+    font-size:5rem;
+    color:#d63384;
+}
+
+.poem{
+    font-size:1.2rem;
+    line-height:2;
+    color:#7a2954;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 28px;
+    border-radius:40px;
+    text-decoration:none;
+    color:white;
+    background:#ff5c8a;
+    transition:0.4s;
+    
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+@keyframes fadeIn{
+    from{
+        opacity:0;
+        transform:translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* Rose Petals */
+.petal{
+    position:absolute;
+    top:-50px;
+    font-size:25px;
+    animation:fall linear infinite;
+    opacity:.8;
+}
+
+@keyframes fall{
+    0%{
+        transform:translateY(-10vh) rotate(0deg);
+    }
+    100%{
+        transform:translateY(110vh) rotate(360deg);
+    }
+}@keyframes floatUp{
+
+0%{
+transform:translateY(0);
+opacity:1;
+}
+
+100%{
+transform:translateY(-100vh);
+opacity:0;
+}
+
+}
